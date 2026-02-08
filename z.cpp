@@ -20,7 +20,12 @@ template<class T>inline istream& operator>>(istream& in,vector<T>& v){for(T& x:v
 
 
 void solution(ll &T){
-    
+    int n; cin>>n;
+    long long sum = 0;
+    for(int i=0; i<n; i++){
+        sum+=i;
+    }
+    cout<<sum<<endl;
 }
 
 signed main(){

@@ -4,8 +4,8 @@
 #![allow(unused_macros)]
 #![allow(unused_mut)]
 
-mod minimum_height_trees;
 
-fn main() {
-    print!("Hi there");
-}
+
+
+
+fn main() {}
